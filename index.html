@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gagan K | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a class="brand" href="index.html">GK</a>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+        🌙
+      </button>
+    </nav>
+
+    <header class="hero">
+      <h1><span id="greeting">Hello</span>, I'm <span>Gagan K</span> 👋</h1>
+      <p>3rd Sem B.Tech CSE (Section B) | Aspiring Software Engineer</p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="projects.html">View My Work</a>
+        <a class="btn btn-outline" href="contact.html">Contact Me</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="underline"></div>
+        <div class="about-grid">
+          <img
+            class="avatar"
+            src="assets/profile.jpeg"
+            alt="Gagan K portrait"
+            onerror="this.style.display = 'none'"
+          />
+          <div>
+            <span class="meta-pill"
+              >Reg No: 25ETCS002095 • 3rd Sem CSE • Section B</span
+            >
+            <p>
+              I am a 3rd-semester B.Tech Computer Science and Engineering
+              student (Section B) building a strong foundation in programming,
+              problem solving, and web development. I enjoy turning ideas into
+              clean, practical projects and learning modern tools.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="underline"></div>
+        <div class="cards-grid">
+          <article class="card">
+            <div>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                Responsive multi-page developer portfolio with light/dark mode.
+              </p>
+              <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+            <a class="btn btn-primary" href="projects.html">View Project</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3>Task Manager App</h3>
+              <p>
+                To-do list with categories, due dates, and completion tracking.
+              </p>
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+            </div>
+            <a
+              class="btn btn-primary"
+              href="project-code.html?project=task_manager.js"
+              >View Source Code</a
+            >
+          </article>
+
+          <article class="card">
+            <div>
+              <h3>Academic Mini Utility</h3>
+              <p>
+                Console/script utility for practicing logic, data handling, and
+                grading.
+              </p>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">C</span>
+                <span class="tag">Git</span>
+              </div>
+            </div>
+            <a
+              class="btn btn-primary"
+              href="project-code.html?project=student_marks.py"
+              >View Source Code</a
+            >
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Gagan K (25ETCS002095) • 3rd Sem B.Tech CSE, Section B
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
